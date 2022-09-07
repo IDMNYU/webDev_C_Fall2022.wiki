@@ -1,4 +1,4 @@
 ##### Class participants:
 * ⌖ Rebecca 💻
 
-🐠 Angela 🐠
+* 🐠 Angela 🐠
