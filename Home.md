@@ -1,2 +1,3 @@
 ##### Class participants:
 * ⌖ Rebecca 💻
+🐠 Angela 🐠
