@@ -8,3 +8,5 @@
 * 🐐 Hannah 🐐
 
 * ❄️ Hah-Young ❄️ 
+
+* Natalie 🤠 🥳
