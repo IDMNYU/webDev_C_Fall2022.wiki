@@ -12,3 +12,6 @@
 * Intro to [Unix + the Command Line ]
   * In Class Exercise: Learning Unix - Help the Zoo Keepers!
 * Intro to < HTML > - txt + image
+
+###### As We May Think Responses
+* Rebecca - [my great project title code](https://twitter.com/rebeccaleopold/status/1567900778677010432/photo/1) +
