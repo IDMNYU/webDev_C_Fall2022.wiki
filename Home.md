@@ -21,4 +21,6 @@
 
 * 🪔 Tanvi 🪔
 
-* 🍣 k a i 🍣
+* 🍣 k a I 🍣
+
+* 🦉 Mirna 🍜 
