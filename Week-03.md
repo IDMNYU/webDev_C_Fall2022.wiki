@@ -1,14 +1,17 @@
 ##### Tuesday September 13
-* Install Git
-* Setting up Github pages
+* Discuss Bush reading + response sites
+* Git, Github + Github pages
+
 
 ###### Assignment
-Reading
+* Finish setting up your Github pages site. 
+Reading:
+About 1 hour and 45 minutes. Be prepared to make a website response to the "reading" for next week.
   * episode 1: https://www.youtube.com/watch?v=0pDE4VX_9Kk
   * episode 2: https://www.youtube.com/watch?v=m1GI8mNU5Sg 
   * episode 3: https://www.youtube.com/watch?v=Z7wi8jd7aC4
   * episode 4: https://www.youtube.com/watch?v=5jTUebm73IY
-Be prepared to make a website response to the above "reading" for next week.
+
 
 
 
