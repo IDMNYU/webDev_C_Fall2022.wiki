@@ -16,4 +16,4 @@
 ###### As We May Think Responses
 * Rebecca - [my great project title code](https://twitter.com/rebeccaleopold/status/1567900778677010432/photo/1) +
 * Mirna - [My response](https://docs.google.com/document/d/17_BhKRgE_cCtPbQwyp0D1wcPmhJiKvc50Rob4kj6UG0/edit?usp=sharing)
-* Kai - [:re As We May Think](https://docs.google.com/document/d/17_BhKRgE_cCtPbQwyp0D1wcPmhJiKvc50Rob4kj6UG0/edit?usp=sharing))
+* Kai - [:re As We May Think](https://docs.google.com/document/d/1czrvtnXLquegY7Edq3fTT5x4CH7_xC39ykBFUlXUSNE/edit?usp=sharing)
