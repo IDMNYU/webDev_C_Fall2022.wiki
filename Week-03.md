@@ -12,8 +12,6 @@ About 1 hour and 45 minutes. Be prepared to make a website response to the "read
   * episode 3: https://www.youtube.com/watch?v=Z7wi8jd7aC4
   * episode 4: https://www.youtube.com/watch?v=5jTUebm73IY
 
-
-
-
 ##### Thursday September 15
 * Intro to Ways of Seeing
+* Semantic HTML
