@@ -19,3 +19,4 @@
 * Kai - [:re As We May Think](https://docs.google.com/document/d/1czrvtnXLquegY7Edq3fTT5x4CH7_xC39ykBFUlXUSNE/edit?usp=sharing)
 * Hannah - [Code](https://github.com/hannah-y-zhao/HW1-BushResponse)  -->  [Live Site](https://hannah-y-zhao.github.io/HW1-BushResponse/)
 * Amy - [my stuff](https://docs.google.com/document/d/1S9lCgkL7iiezkH42S0lU4gE_vBbMaWGf1mtH4xWPhes/edit?usp=sharing)
+* Ethan - [My response.](https://docs.google.com/document/d/1k2n3w4R3w089QXpG680yZGtb1tW45B517nXRTtjF4Cg/edit?usp=sharing)
