@@ -23,7 +23,7 @@
 
 * 🍣 k a I 🍣
 
-* 🦉 Mirna 🍜 
+* [🦉 Mirna 🍜](https://mirna-ashour.github.io) 
 
 * 💃🏽 Sunny 🕺🏽
 
