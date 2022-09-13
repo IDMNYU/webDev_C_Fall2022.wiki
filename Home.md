@@ -1,7 +1,7 @@
 ##### Class participants:
 * ⌖ Rebecca 💻
 
-* 🐠 Angela 🐠
+* 🐠 Angela 🐠 [Github Page](https://angelazhen.github.io/)
 
 * 🎈 Ethan 🎈- https://erw9695.github.io/
 
