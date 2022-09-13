@@ -13,7 +13,7 @@
 
 * 🦖 Anagha 🦖
 
-* 🗿 Ashley 🦐 - (https://ashleyhou.github.io/)
+* 🗿 Ashley 🦐 - [https://ashleyhou.github.io/)
 
 * ☔️ Lydia ☔️
 
@@ -33,4 +33,4 @@
 
 * 🦈 Anees 🕺
 
-* 🥐 Thaison 🥐 https://thaileaf.github.io/
+* 🥐 Thaison 🥐
