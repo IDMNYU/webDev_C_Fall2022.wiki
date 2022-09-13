@@ -3,7 +3,7 @@
 
 * 🐠 Angela 🐠
 
-* 🎈 Ethan 🎈
+* 🎈 Ethan 🎈- https://erw9695.github.io/
 
 * 🐐 Hannah 🐐
 
