@@ -6,7 +6,7 @@
 ###### Assignment
 * Discord Invite link:[https://discord.gg/fkETHPT8](https://discord.gg/fkETHPT8)
 * Finish setting up your Github pages site. Remember you will use this to maintain your assignments and keep them organized. For an example file path structure see my sample repo here: [http://rebleo.github.io](http://rebleo.github.io)
-Reading:
+* Reading:
 About 1 hour and 45 minutes. Be prepared to make a website response to the "reading" for Tuesdays class.
   * episode 1: https://www.youtube.com/watch?v=0pDE4VX_9Kk
   * episode 2: https://www.youtube.com/watch?v=m1GI8mNU5Sg 
