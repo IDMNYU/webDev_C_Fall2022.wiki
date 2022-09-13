@@ -11,7 +11,7 @@
 
 * 🤠 Natalie 🥳 - [GitHub Page](file:///Users/nataliebruns/Desktop/WebDev/nab9478.github.io/index.html)
 
-* 🦖 Anagha 🦖
+* 🦖 Anagha 🦖 - file:///Users/anaghamenon/Desktop/Fall/webDev/anaghamenonnn.github.io/index.html
 
 * 🗿 Ashley 🦐 - [https://ashleyhou.github.io/)
 
