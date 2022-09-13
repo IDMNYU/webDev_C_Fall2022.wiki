@@ -4,6 +4,7 @@
 
 
 ###### Assignment
+* Discord Invite link:[https://discord.gg/fkETHPT8](https://discord.gg/fkETHPT8)
 * Finish setting up your Github pages site. 
 Reading:
 About 1 hour and 45 minutes. Be prepared to make a website response to the "reading" for next week.
