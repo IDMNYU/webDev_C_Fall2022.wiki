@@ -24,3 +24,4 @@
 * Tanvi --> [my response](https://docs.google.com/document/d/1c3g47kz56ZMR84Li768cuM2nJe8xIfrSKdha7nraPwU/edit?usp=sharing)
 * Ashley - [my response](https://docs.google.com/document/d/1WndQn6iy4kpoj5XpCeFY13jMbUiQstbKTKiyFAelm9E/edit?usp=sharing)
 * Sunny — [my response](https://docs.google.com/document/d/1KVp_lcHvFMdYr5kSri75enOJIeW6vYI1mR29pDT06Hg/edit?usp=sharing)
+* Hah-Young Kim - [my response](https://docs.google.com/document/d/1E6U9OODlsZkfIryMm49hqdUfk9oe0B9APb6PlNfOe-A/edit?usp=sharing)
