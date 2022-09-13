@@ -23,3 +23,4 @@
 * Angela - [Code](https://twitter.com/angelayz6531/status/1569567568796565504?s=20&t=PmuaB6HIv6CacDBUouOd1A) + [Live Site](https://angelazhen.github.io/angela-zhen/)
 * Tanvi --> [my response](https://docs.google.com/document/d/1c3g47kz56ZMR84Li768cuM2nJe8xIfrSKdha7nraPwU/edit?usp=sharing)
 * Ashley - [my response](https://docs.google.com/document/d/1WndQn6iy4kpoj5XpCeFY13jMbUiQstbKTKiyFAelm9E/edit?usp=sharing)
+* Sunny — Re: As You May Think (https://docs.google.com/document/d/1KVp_lcHvFMdYr5kSri75enOJIeW6vYI1mR29pDT06Hg/edit?usp=sharing)
