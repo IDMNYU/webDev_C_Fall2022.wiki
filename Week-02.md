@@ -22,4 +22,3 @@
 * Ethan - [My response.](https://docs.google.com/document/d/1k2n3w4R3w089QXpG680yZGtb1tW45B517nXRTtjF4Cg/edit?usp=sharing)
 * Angela - [Code](https://twitter.com/angelayz6531/status/1569567568796565504?s=20&t=PmuaB6HIv6CacDBUouOd1A) + [Live Site](https://angelazhen.github.io/angela-zhen/)
 * Tanvi --> [my response](https://docs.google.com/document/d/1c3g47kz56ZMR84Li768cuM2nJe8xIfrSKdha7nraPwU/edit?usp=sharing)
-* Hah-Young Kim - [my response](https://docs.google.com/document/d/1E6U9OODlsZkfIryMm49hqdUfk9oe0B9APb6PlNfOe-A/edit?usp=sharing)
