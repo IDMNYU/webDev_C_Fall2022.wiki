@@ -27,3 +27,4 @@
 * Hah-Young Kim - [my response](https://docs.google.com/document/d/1E6U9OODlsZkfIryMm49hqdUfk9oe0B9APb6PlNfOe-A/edit?usp=sharing)
 * Tom - [Code + My Response](https://imgur.com/a/eRAmqyA)
 * Othman - [Code and Website Screenshots] https://imgur.com/gallery/06kI7EU
+* Natalie - [As We May Think Response] (https://docs.google.com/document/d/1nbBvaD73-mb06ya8CXtY-M6wN_BKN09hucrEqWwERjs/edit?usp=sharing}
