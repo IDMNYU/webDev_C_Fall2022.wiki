@@ -20,3 +20,4 @@
 * Hannah - [Code](https://github.com/hannah-y-zhao/HW1-BushResponse)  -->  [Live Site](https://hannah-y-zhao.github.io/HW1-BushResponse/)
 * Amy - [my stuff](https://docs.google.com/document/d/1S9lCgkL7iiezkH42S0lU4gE_vBbMaWGf1mtH4xWPhes/edit?usp=sharing)
 * Ethan - [My response.](https://docs.google.com/document/d/1k2n3w4R3w089QXpG680yZGtb1tW45B517nXRTtjF4Cg/edit?usp=sharing)
+* Angela - [Code](https://twitter.com/angelayz6531/status/1569567568796565504?s=20&t=PmuaB6HIv6CacDBUouOd1A) + [Live Site](https://angelazhen.github.io/angela-zhen/)
