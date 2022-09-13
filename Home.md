@@ -21,7 +21,7 @@
 
 * 🪔 Tanvi 🪔
 
-* 🍣 k a I 🍣
+* 🍣 k a I -(https://kdouglass97.github.io/) 🍣
 
 * 🦉 Mirna 🍜 
 
