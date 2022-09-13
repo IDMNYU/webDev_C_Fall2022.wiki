@@ -32,3 +32,5 @@
 * ❉ Lucia ❉
 
 * 🦈 Anees 🕺
+
+* 🥐 Thaison 🥐
