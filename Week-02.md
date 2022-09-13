@@ -17,7 +17,7 @@
 * Rebecca - [my great project title code](https://twitter.com/rebeccaleopold/status/1567900778677010432/photo/1) +
 * Mirna - [My response](https://docs.google.com/document/d/17_BhKRgE_cCtPbQwyp0D1wcPmhJiKvc50Rob4kj6UG0/edit?usp=sharing)
 * Kai - [:re As We May Think](https://docs.google.com/document/d/1czrvtnXLquegY7Edq3fTT5x4CH7_xC39ykBFUlXUSNE/edit?usp=sharing)
-* Hannah - [Code](https://github.com/hannah-y-zhao/HW1-BushResponse)  -->  [Live Site](https://hannah-y-zhao.github.io/HW1-BushResponse/) ;;; (github desktop)[https://www.notion.so/GitHub-Workshop-34aa2396bf1345c98a95a20ac8cf21e5]
+* Hannah - [Code](https://github.com/hannah-y-zhao/HW1-BushResponse)  -->  [Live Site](https://hannah-y-zhao.github.io/HW1-BushResponse/) ;;; [github desktop](https://www.notion.so/GitHub-Workshop-34aa2396bf1345c98a95a20ac8cf21e5)
 * Amy - [my stuff](https://docs.google.com/document/d/1S9lCgkL7iiezkH42S0lU4gE_vBbMaWGf1mtH4xWPhes/edit?usp=sharing)
 * Ethan - [My response.](https://docs.google.com/document/d/1k2n3w4R3w089QXpG680yZGtb1tW45B517nXRTtjF4Cg/edit?usp=sharing)
 * Angela - [Code](https://twitter.com/angelayz6531/status/1569567568796565504?s=20&t=PmuaB6HIv6CacDBUouOd1A) + [Live Site](https://angelazhen.github.io/angela-zhen/)
