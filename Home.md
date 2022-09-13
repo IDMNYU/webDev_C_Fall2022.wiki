@@ -19,7 +19,7 @@
 
 * 🤯 Othman 🥒
 
-* [Tanvi](https://tanvisaini.github.io)
+* [🌼Tanvi🌼](https://tanvisaini.github.io)
 
 * 🍣 k a I 🍣
 
