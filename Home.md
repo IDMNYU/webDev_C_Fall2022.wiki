@@ -21,7 +21,7 @@
 
 * [🌼Tanvi🌼](https://tanvisaini.github.io)
 
-* 🍣 k a i 🍣
+* 🍣 k a i 🍣 (https://kdouglass97.github.io/)
 
 * [🦉 Mirna 🍜](https://mirna-ashour.github.io) 
 
