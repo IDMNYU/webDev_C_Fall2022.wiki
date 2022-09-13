@@ -29,3 +29,4 @@
 * Othman - [Code and Website Screenshots] https://imgur.com/gallery/06kI7EU
 * Natalie - [As We May Think Response](https://docs.google.com/document/d/1nbBvaD73-mb06ya8CXtY-M6wN_BKN09hucrEqWwERjs/edit?usp=sharing)
 * Anagha - https://docs.google.com/document/d/1glDgbsdagsarzS1b0FU4k3c-2q9SLlvnHh-IIF9UNhk/edit?usp=sharing
+* Lucia - [As We May Think] - [response](https://docs.google.com/document/d/1HygLX-AjczmxLkWUe_S6Eun8INE96oP75QcQChKkQi8/edit?usp=sharing)
