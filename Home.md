@@ -7,7 +7,7 @@
 
 * 🐐 Hannah 🐐
 
-* ❄️ Hah-Young ❄️ - https://hahyoungkim.github.io/
+* ❄️ Hah-Young ❄️ 
 
 * Natalie 🤠 🥳
 
@@ -27,7 +27,7 @@
 
 * 💃🏽 Sunny 🕺🏽
 
-* ✿ Amy Fouzia ✿
+* [✿ Amy Fouzia ✿](https://amy-fouzia.github.io/)
 
 * ❉ Lucia ❉
 
