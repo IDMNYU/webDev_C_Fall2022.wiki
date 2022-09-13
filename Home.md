@@ -19,9 +19,9 @@
 
 * 🤯 Othman 🥒
 
-* 🪔 Tanvi 🪔
+* [Tanvi](https://tanvisaini.github.io)
 
-* 🍣 k a I -(https://kdouglass97.github.io/) 🍣
+* 🍣 k a I 🍣
 
 * 🦉 Mirna 🍜 
 
