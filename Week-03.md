@@ -14,5 +14,6 @@ About 1 hour and 45 minutes. Be prepared to make a website response to the "read
   * episode 4: https://www.youtube.com/watch?v=5jTUebm73IY
 
 ##### Thursday September 15
+* Review Github Pages workflow
 * Intro to Ways of Seeing
 * Semantic HTML
