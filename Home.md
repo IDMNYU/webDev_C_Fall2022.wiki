@@ -1,5 +1,5 @@
 ##### Class participants:
-* ⌖ Rebecca 💻
+* ⌖ Rebecca 💻 - [example github pages page](https://rebleo.github.io/))
 
 * 🐠 Angela 🐠 [Github Page](https://angelazhen.github.io/)
 
