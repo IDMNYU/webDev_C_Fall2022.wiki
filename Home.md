@@ -5,7 +5,7 @@
 
 * 🎈 Ethan 🎈- https://erw9695.github.io/
 
-* 🐐 Hannah 🐐
+* 🐐 Hannah 🐐 [HW Blog](https://hannah-y-zhao.github.io/Web-Dev-Blog/)
 
 * ❄️ Hah-Young ❄️ 
 
