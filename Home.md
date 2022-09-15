@@ -13,7 +13,7 @@
 
 * 🦖 Anagha 🦖 - https://anaghamenonnn.github.io/
 
-* 🗿 Ashley 🦐 - [https://ashleyhou.github.io/)
+* 🗿 [Ashley](https://ashleyhou.github.io/) 🦐
 
 * ☔️ Lydia ☔️
 
