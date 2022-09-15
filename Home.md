@@ -29,7 +29,7 @@
 
 * [✿ Amy Fouzia ✿](https://amy-fouzia.github.io/)
 
-* ❉ Lucia ❉
+* ❉ Lucia ❉ [mypage](https://luc1am.github.io/)
 
 * 🦈 Anees 🕺
 
