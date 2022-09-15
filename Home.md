@@ -7,7 +7,7 @@
 
 * 🐐 Hannah 🐐 [HW Blog](https://hannah-y-zhao.github.io/Web-Dev-Blog/)
 
-* ❄️ Hah-Young ❄️ 
+* ❄️ Hah-Young ❄️ (https://hahyoungkim.github.io/)
 
 * 🤠 Natalie 🥳 - [GitHub Page](file:///Users/nataliebruns/Desktop/WebDev/nab9478.github.io/index.html)
 
