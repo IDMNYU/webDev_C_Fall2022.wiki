@@ -17,3 +17,5 @@ About 1 hour and 45 minutes. Be prepared to make a website response to the "read
 * Review Github Pages workflow
 * Intro to Ways of Seeing
 * Semantic HTML
+
+##### Berger Response Sites
