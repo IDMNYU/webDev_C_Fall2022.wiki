@@ -17,7 +17,7 @@
 
 * ☔️ Lydia ☔️
 
-* 🤯 Othman 🥒
+* [🤯 Othman 🥒] (https://imgur.com/gallery/hxCrsDX)
 
 * [🌼Tanvi🌼](https://tanvisaini.github.io)
 
