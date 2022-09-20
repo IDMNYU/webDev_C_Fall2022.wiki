@@ -25,7 +25,7 @@
 
 * [🦉 Mirna 🍜](https://mirna-ashour.github.io) 
 
-* 💃🏽 Sunny 🕺🏽
+* [💃🏽 Sunny 🕺🏽](https://sunnysequeira.github.io/)
 
 * [✿ Amy Fouzia ✿](https://amy-fouzia.github.io/)
 
