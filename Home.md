@@ -9,7 +9,7 @@
 
 * 🍰 Hah-Young 🍰 - https://hahyoungkim.github.io/
 
-* 🤠 Natalie 🥳 - [GitHub Page](file:///Users/nataliebruns/Desktop/WebDev/nab9478.github.io/index.html)
+* 🤠 Natalie 🥳 - [https://nab9478.github.io/](GitHub Page!)
 
 * 🦖 Anagha 🦖 - file:///Users/anaghamenon/Documents/GitHub/anaghamenonnn.github.io/index.html
 
