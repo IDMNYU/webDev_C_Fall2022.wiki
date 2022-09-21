@@ -11,7 +11,7 @@
 
 * 🤠 Natalie 🥳 - [GitHub page](https://nab9478.github.io/)
 
-* 🦖 Anagha 🦖 - file:///Users/anaghamenon/Documents/GitHub/anaghamenonnn.github.io/index.html
+* 🦖 Anagha 🦖 - 
 
 * 🗿 [Ashley](https://ashleyhou.github.io/) 🦐
 
