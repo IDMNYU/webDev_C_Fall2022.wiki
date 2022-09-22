@@ -20,7 +20,7 @@ Mirna - [Ways of Seeing response](https://mirna-ashour.github.io/week2/response.
 
 Ethan - [Ways of Seeing](https://erw9695.github.io/Assignments/Week3Assignment/week3assignment.html)
 
-Natalie - [https://nab9478.github.io/week03/WaysOfSeeing.html](Ways of Seeing Response)
+Natalie - [Ways of Seeing](https://nab9478.github.io/week03/WaysOfSeeing.html)
 
 Tanvi - [Ways of Seeing](https://tanvisaini.github.io/responses.html)
 
