@@ -1,10 +1,6 @@
 ##### Thursday September 22
 Discuss Ways of Seeing
 
-##### Assignment:
-* Do this code exercise - [Flexbox Froggy](https://flexboxfroggy.com/)
-* Read - [Personal Effects](https://www.poetryfoundation.org/poems/148331/personal-effects) - Solmaz Sharif
-
 ###### Ways of Seeing Response Sites:
 
 Hannah - [Ways of Seeing](https://hannah-y-zhao.github.io/Web-Dev-Blog/HW2-BergerResponse/index.html)
@@ -30,3 +26,7 @@ Thaison - https://thaileaf.github.io/
 Lucia - [response](https://luc1am.github.io/waysOfSeeing.html)
 
 Tom - [Ways of Seeing](https://thomasmccluskey.github.io/portfolio/assignment1.html)
+
+##### Assignment:
+* Do this code exercise - [Flexbox Froggy](https://flexboxfroggy.com/)
+* Read - [Personal Effects](https://www.poetryfoundation.org/poems/148331/personal-effects) - Solmaz Sharif
