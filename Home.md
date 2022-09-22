@@ -35,6 +35,6 @@
 
 * 🥐 Thaison 🥐 https://thaileaf.github.io/
 
-* 🐊 Tom 🐊 https://thomasmccluskey.github.io/
+* 🐊 Tom 🐊 https://thomasmccluskey.github.io/thomasmccluskey/
 
 * 👾 Cody 🔮
