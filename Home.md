@@ -31,7 +31,7 @@
 
 * ❉ Lucia ❉ [mypage](https://luc1am.github.io/)
 
-* [🦈 Anees 🕺] https://aneeschopra.github.io/
+* [🦈 Anees 🕺] (https://aneeschopra.github.io/)
 
 * 🥐 Thaison 🥐 https://thaileaf.github.io/
 
