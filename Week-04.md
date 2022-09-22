@@ -23,3 +23,5 @@ Ethan - [Ways of Seeing](https://erw9695.github.io/Assignments/Week3Assignment/w
 Natalie - [https://nab9478.github.io/week03/WaysOfSeeing.html](Ways of Seeing Response)
 
 Tanvi - [Ways of Seeing](https://tanvisaini.github.io/responses.html)
+
+Thaison - https://thaileaf.github.io/
