@@ -3,7 +3,7 @@ Discuss Ways of Seeing
 
 ##### Assignment:
 * Do this code exercise - [Flexbox Froggy](https://flexboxfroggy.com/)
-* Reading coming soon 
+* Read - [Personal Effects](https://www.poetryfoundation.org/poems/148331/personal-effects) - Solmaz Sharif
 
 ###### Ways of Seeing Response Sites:
 
