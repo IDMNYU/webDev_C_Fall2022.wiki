@@ -25,3 +25,5 @@ Natalie - [Ways of Seeing](https://nab9478.github.io/week03/WaysOfSeeing.html)
 Tanvi - [Ways of Seeing](https://tanvisaini.github.io/responses.html)
 
 Thaison - https://thaileaf.github.io/
+
+Lucia - [response](https://luc1am.github.io/waysOfSeeing.html)
