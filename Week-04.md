@@ -29,6 +29,8 @@ Lucia - [response](https://luc1am.github.io/waysOfSeeing.html)
 
 Tom - [Ways of Seeing](https://thomasmccluskey.github.io/portfolio/assignment1.html)
 
+Amy - [Ways of Seeing](https://amy-fouzia.github.io/webDev)
+
 ##### Assignment:
 * Do this code exercise - [Flexbox Froggy](https://flexboxfroggy.com/)
 * Read - [Personal Effects](https://www.poetryfoundation.org/poems/148331/personal-effects) - Solmaz Sharif
