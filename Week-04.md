@@ -10,7 +10,7 @@ Hannah - [Ways of Seeing](https://hannah-y-zhao.github.io/Web-Dev-Blog/HW2-Berge
 
 Othman - [Ways of Seeing](https://imgur.com/gallery/hxCrsDX)
 
-Kai Douglass [re: Ways of Seeing] (https://kdouglass97.github.io/week3/index.html)
+Kai Douglass [re: Ways of Seeing](https://kdouglass97.github.io/week3/index.html)
 
 Ethan - [Ways of Seeing](https://erw9695.github.io/Assignments/Week3Assignment/week3assignment.html)
 
