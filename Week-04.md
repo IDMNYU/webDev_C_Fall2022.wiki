@@ -13,3 +13,5 @@ Othman - [Ways of Seeing](https://imgur.com/gallery/hxCrsDX)
 Kai Douglass [re: Ways of Seeing] (https://kdouglass97.github.io/week3/index.html)
 
 Ethan - [Ways of Seeing](https://erw9695.github.io/Assignments/Week3Assignment/week3assignment.html)
+
+Angela - [Ways of Seeing](https://angelazhen.github.io/assignments/week3/waysofseeing.html)
