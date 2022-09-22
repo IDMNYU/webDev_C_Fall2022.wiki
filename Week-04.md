@@ -9,5 +9,5 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 Hannah - [Ways of Seeing](https://hannah-y-zhao.github.io/Web-Dev-Blog/HW2-BergerResponse/index.html)
 
 Othman - [Ways of Seeing](https://imgur.com/gallery/hxCrsDX)
+
 Kai Douglass [re: Ways of Seeing] (https://kdouglass97.github.io/week3/index.html)
-Lucia - [response](https://luc1am.github.io/waysOfSeeing.html)
