@@ -15,3 +15,5 @@ Kai Douglass [re: Ways of Seeing] (https://kdouglass97.github.io/week3/index.htm
 Ethan - [Ways of Seeing](https://erw9695.github.io/Assignments/Week3Assignment/week3assignment.html)
 
 Angela - [Ways of Seeing](https://angelazhen.github.io/assignments/week3/waysofseeing.html)
+
+Mirna - [Ways of Seeing response](https://mirna-ashour.github.io/week2/response.html)
