@@ -31,7 +31,7 @@ Tom - [Ways of Seeing](https://thomasmccluskey.github.io/portfolio/assignment1.h
 
 Amy - [Ways of Seeing](https://amy-fouzia.github.io/webDev)
 
-Sunny — [Ways of Seeing] (https://sunnysequeira.github.io/webdev2.html)
+Sunny — [Ways of Seeing](https://sunnysequeira.github.io/webdev2.html)
 
 ##### Assignment:
 * Do this code exercise - [Flexbox Froggy](https://flexboxfroggy.com/)
