@@ -23,7 +23,7 @@ Tanvi - [Ways of Seeing](https://tanvisaini.github.io/responses.html)
 
 Thaison - https://thaileaf.github.io/
 
-Anees - https://aneeschopra.github.io/poster.html
+Anees - https://aneeschopra.github.io/poster.html -- reading at the bottom: https://aneeschopra.github.io/readings.html
 
 Anagha - anaghamenonnn.github.io/waysofseeing.html
 
