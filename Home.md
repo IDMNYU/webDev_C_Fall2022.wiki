@@ -37,4 +37,4 @@
 
 * 🐊 Tom 🐊 https://thomasmccluskey.github.io/thomasmccluskey/
 
-* 👾 Cody 🔮 - [ https://cody-jiang-zhihong.github.io/ ]
+* 👾 Cody 🔮 - (https://cody-jiang-zhihong.github.io/)
