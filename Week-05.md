@@ -1,5 +1,5 @@
 ##### Tuesday September 27
-* Group Annotate - Personal Effects - Solmaz Sharif
+* Group Annotate - [Personal Effects - Solmaz Sharif](https://github.com/IDMNYU/webDev_C_Fall2022/blob/main/week05/Personal_Effects_Solmaz_Sharif.pdf)
 * intro to Response CSS
 
 
