@@ -35,6 +35,8 @@ Amy - [Ways of Seeing](https://amy-fouzia.github.io/webDev)
 
 Sunny — [Ways of Seeing](https://sunnysequeira.github.io/webdev2.html)
 
+Ashley - [Ways of Seeing](https://ashleyhou.github.io/)
+
 ##### Assignment:
 * Do this code exercise - [Flexbox Froggy](https://flexboxfroggy.com/)
 * Read - [Personal Effects](https://www.poetryfoundation.org/poems/148331/personal-effects) - Solmaz Sharif
