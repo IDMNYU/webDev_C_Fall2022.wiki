@@ -1,5 +1,5 @@
 ##### Tuesday September 27
-* Group Annotate - [Personal Effects - Solmaz Sharif](https://github.com/IDMNYU/webDev_C_Fall2022/blob/main/week05/Personal_Effects_Solmaz_Sharif.pdf)
+* Group Annotate - [Personal Effects - Solmaz Sharif](https://www.poetryfoundation.org/poems/148331/personal-effects)
 * intro to Response CSS
 
 https://support.microsoft.com/en-us/windows/windows-keyboard-tips-and-tricks-588e0b72-0fff-6d3f-aeee-6e5116097942#:~:text=Insert%20emojis%2C%20GIFs%2C%20and%20symbols%20with%20the%20emoji%20panel&text=During%20text%20entry%2C%20type%20Windows,from%20GIFs%20and%20Kaomoji%20too!
