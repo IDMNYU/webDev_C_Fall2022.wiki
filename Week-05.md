@@ -31,3 +31,4 @@
 * Anagha- Wireframe: https://docs.google.com/document/d/15cdYQwcEYw7RYGEQCPPr07lgNbjrB0OXMDRdgARA3FQ/edit?usp=sharing; Site--> anaghamenonnn.github.io/personaleffects.html
 * Anees - https://aneeschopra.github.io/ 
 * Tom - [Wireframe](https://imgur.com/a/68cSFWb) -> [Live site](https://thomasmccluskey.github.io/personaleffects/)
+* Ash - [wireframe](https://docs.google.com/document/d/1UID5Q6FvjwYgbwhMC3-oq5spoM95soHGZWj-yUdzwFA/edit?usp=sharing) - [website](https://ashleyhou.github.io/)
