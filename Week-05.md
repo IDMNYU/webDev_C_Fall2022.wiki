@@ -36,4 +36,4 @@
 * Natalie - [Wireframe ](https://docs.google.com/document/d/1Dlyxu6xcGju4gW8JV6sqPv47o278AXjPzQ-NAArmh5Q/edit?usp=sharing) [Website](https://nab9478.github.io/week05/personaleffects.html)
 * Thaison - [Wireframe] https://gyazo.com/41d0cc426e8afd1a11d789953b77c9fd [Website] [Website](https://thaileaf.github.io/)
 * Othman - (https://imgur.com/a/y8xNkCB)
-* [Kai-no wirefram] - (https://kdouglass97.github.io/week4/index.html) 
+* [Kai-no wireframe] - https://kdouglass97.github.io/week4/index.html
