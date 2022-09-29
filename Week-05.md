@@ -25,5 +25,5 @@
 * Hannah - [Wireframe](https://www.figma.com/file/axdM0XxiPrtCiUYErKnbEg/webdev-poem-wireframe) -> [Live site](https://hannah-y-zhao.github.io/Web-Dev-Blog/)
 * Hah-Young: [Response](https://hahyoung-kim.github.io/), [Wireframe](https://docs.google.com/document/d/1ZcNmxJgvoZP399iHsYZfC_R8g6md47zAlR9mlZfBAFw/edit)
 * Tanvi - [Creative Response](https://tanvisaini.github.io/aPoetryOfProximity.html) -> [wireframe](https://drive.google.com/file/d/1LPyHpa2mUBCWwKZX0zXZAh6WNkveaSf7/view?usp=sharing)
-* Cody - [Not so creative response](https://cody-jiang-zhihong.github.io/week5.html)
+* Cody - [Not so creative response + wireframe](https://cody-jiang-zhihong.github.io/week5.html)
 * Ethan - [Wireframe](https://docs.google.com/document/d/1ZDqz0F4M_i4Vn2BBFDHa8M_wLKutxVRrdNdvCAOvPS0/edit?usp=sharing) - [Website](https://erw9695.github.io/Assignments/Week4Assignment/week4assignment.html)
