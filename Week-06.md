@@ -7,7 +7,7 @@
 * America, Seen Through Photographs, Darkly - stndt1, stndt 2
 * Melancholy Objects
 * The Heroism of Vision
-* Photographic Evangels
+* Photographic Evangels - Hannah, Tom
 * the Image-World
 
 ##### Thursday October 6
