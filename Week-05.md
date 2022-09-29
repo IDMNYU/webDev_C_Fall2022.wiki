@@ -33,3 +33,4 @@
 * Tom - [Wireframe](https://imgur.com/a/68cSFWb) -> [Live site](https://thomasmccluskey.github.io/personaleffects/)
 * Ash - [wireframe](https://docs.google.com/document/d/1UID5Q6FvjwYgbwhMC3-oq5spoM95soHGZWj-yUdzwFA/edit?usp=sharing) - [website](https://ashleyhou.github.io/)
 * Angela - [Wireframe](https://docs.google.com/document/d/1DH7qfGoN0RBKvnBzCQm3DWNSN0wOzKUO_yNtBiIP9dg/edit) + [Site](https://angelazhen.github.io/assignments/week4/personaleffects.html)
+* Natalie - [Wireframe ](https://docs.google.com/document/d/1Dlyxu6xcGju4gW8JV6sqPv47o278AXjPzQ-NAArmh5Q/edit?usp=sharing) [Website](https://nab9478.github.io/week05/personaleffects.html)
