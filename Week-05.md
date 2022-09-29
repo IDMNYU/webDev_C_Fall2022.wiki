@@ -27,3 +27,4 @@
 * Tanvi - [Creative Response](https://tanvisaini.github.io/aPoetryOfProximity.html) -> [wireframe](https://drive.google.com/file/d/1LPyHpa2mUBCWwKZX0zXZAh6WNkveaSf7/view?usp=sharing)
 * Cody - [Not so creative response + wireframe](https://cody-jiang-zhihong.github.io/week5.html)
 * Ethan - [Wireframe](https://docs.google.com/document/d/1ZDqz0F4M_i4Vn2BBFDHa8M_wLKutxVRrdNdvCAOvPS0/edit?usp=sharing) - [Website](https://erw9695.github.io/Assignments/Week4Assignment/week4assignment.html)
+* Sunny — [Wireframe](https://docs.google.com/document/d/19rSLS4U73ERuqEYl_uTqfx4UPNY_6wuEcmBJ-9t3yEg/edit?usp=sharing) - [Website] (https://sunnysequeira.github.io/webdev3.html)
