@@ -19,6 +19,8 @@
 
 ##### Assignment
 * [grid garden](https://cssgridgarden.com/)
+* Read your respective essay from [Susan Sontag's On Photography](http://www.lab404.com/3741/readings/sontag.pdf)
+* Post the names of yr group members + which essay you are working on here.
 
 ##### Student work
 * [Mirna's response](https://mirna-ashour.github.io) + [wire frame](https://docs.google.com/document/d/1XptxRemEbKsFjobvgMqyRiwwdKA8wGhX5mejrW1CBY4/edit?usp=sharing)
