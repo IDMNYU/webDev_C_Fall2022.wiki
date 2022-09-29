@@ -11,7 +11,7 @@
 
 * 🤠 Natalie 🥳 - [GitHub page](https://nab9478.github.io/)
 
-* 🦖 Anagha 🦖 - https://anaghamenonnn.github.io/personaleffects.html ----> Wireframe: https://docs.google.com/document/d/15cdYQwcEYw7RYGEQCPPr07lgNbjrB0OXMDRdgARA3FQ/edit?usp=sharing
+* 🦖 Anagha 🦖 - https://anaghamenonnn.github.io/personaleffects.html 
 
 * 🗿 [Ashley](https://ashleyhou.github.io/) 🦐
 
