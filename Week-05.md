@@ -20,3 +20,5 @@
 ##### Assignment
 * [grid garden](https://cssgridgarden.com/)
 
+##### Student work
+* [Mirna's response](https://mirna-ashour.github.io/week3/response.html) + https://docs.google.com/document/d/1XptxRemEbKsFjobvgMqyRiwwdKA8wGhX5mejrW1CBY4/edit?usp=sharing
