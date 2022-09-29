@@ -21,4 +21,4 @@
 * [grid garden](https://cssgridgarden.com/)
 
 ##### Student work
-* [Mirna's response](https://mirna-ashour.github.io/week3/response.html) + [wire frame](https://docs.google.com/document/d/1XptxRemEbKsFjobvgMqyRiwwdKA8wGhX5mejrW1CBY4/edit?usp=sharing)
+* [Mirna's response](https://mirna-ashour.github.io) + [wire frame](https://docs.google.com/document/d/1XptxRemEbKsFjobvgMqyRiwwdKA8wGhX5mejrW1CBY4/edit?usp=sharing)
