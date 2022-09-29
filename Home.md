@@ -11,7 +11,7 @@
 
 * 🤠 Natalie 🥳 - [GitHub page](https://nab9478.github.io/)
 
-* 🦖 Anagha 🦖 - anaghamenonnn.github.io
+* 🦖 Anagha 🦖 - anaghamenonnn.github.io/personaleffects.html
 
 * 🗿 [Ashley](https://ashleyhou.github.io/) 🦐
 
