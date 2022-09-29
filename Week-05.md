@@ -32,7 +32,7 @@
 * Anees - https://aneeschopra.github.io/ --> https://docs.google.com/document/d/1AZRstzsFrh5QByVRmRGRvMVDr_vCYbmJJDPcrN2U_Cw/edit?usp=sharing
 * Tom - [Wireframe](https://imgur.com/a/68cSFWb) -> [Live site](https://thomasmccluskey.github.io/personaleffects/)
 * Ash - [wireframe](https://docs.google.com/document/d/1UID5Q6FvjwYgbwhMC3-oq5spoM95soHGZWj-yUdzwFA/edit?usp=sharing) - [website](https://ashleyhou.github.io/)
-* Angela - [Wireframe](https://docs.google.com/document/d/1DH7qfGoN0RBKvnBzCQm3DWNSN0wOzKUO_yNtBiIP9dg/edit) + [Site](https://angelazhen.github.io/assignments/week4/personaleffects.html)
+* Angela - [Wireframe](https://docs.google.com/document/d/1DH7qfGoN0RBKvnBzCQm3DWNSN0wOzKUO_yNtBiIP9dg/edit?usp=sharing) + [Site](https://angelazhen.github.io/assignments/week4/personaleffects.html)
 * Natalie - [Wireframe ](https://docs.google.com/document/d/1Dlyxu6xcGju4gW8JV6sqPv47o278AXjPzQ-NAArmh5Q/edit?usp=sharing) [Website](https://nab9478.github.io/week05/personaleffects.html)
 * Thaison - [Wireframe] https://gyazo.com/41d0cc426e8afd1a11d789953b77c9fd [Website] [Website](https://thaileaf.github.io/)
 * Othman - (https://imgur.com/a/y8xNkCB)
