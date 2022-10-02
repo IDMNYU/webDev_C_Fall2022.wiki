@@ -7,7 +7,7 @@
 
 * 🐐 Hannah 🐐 [HW Blog](https://hannah-y-zhao.github.io/Web-Dev-Blog/)
 
-* 🍰 Hah-Young 🍰 - https://hahyoung-kim.github.io/
+* 🍰 Hah-Young 🍰 - [github page] (https://hahyoung-kim.github.io/)
 
 * 🤠 Natalie 🥳 - [GitHub page](https://nab9478.github.io/)
 
