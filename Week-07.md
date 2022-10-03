@@ -4,4 +4,5 @@
 
 
 ##### Thursday October 13
+* Discuss Sontag essays and response sites. 
 
