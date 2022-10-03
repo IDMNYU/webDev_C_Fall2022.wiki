@@ -9,7 +9,7 @@
 ###### the essays:
 * In Plato's Cave - stndt1, stndt 2
 * America, Seen Through Photographs, Darkly - stndt1, stndt 2
-* Melancholy Objects
+* Melancholy Objects - Sunny, Lucia, Hah-Young
 * The Heroism of Vision
 * Photographic Evangels - Hannah, Tom
 * the Image-World
