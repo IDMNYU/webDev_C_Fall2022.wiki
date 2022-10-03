@@ -7,7 +7,7 @@
 * [above code live](https://rebleo.github.io/nyu/2022/sontag/)
 
 ###### the essays:
-* In Plato's Cave - stndt1, stndt 2
+* In Plato's Cave - Angela, Cody, Kai
 * America, Seen Through Photographs, Darkly - stndt1, stndt 2
 * Melancholy Objects - Sunny, Lucia, Hah-Young
 * The Heroism of Vision
