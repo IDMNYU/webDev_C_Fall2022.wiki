@@ -1,6 +1,6 @@
 ##### Tuesday October 4
-* Meet at Zwirner Gallery in Chelsea at 10am 
-* [Diane Arbus Exhibition](https://www.davidzwirner.com/exhibitions/2022/cataclysm-the-1972-diane-arbus-retrospective-revisited)
+* Sontag studio 
+  * come to class prepared to work on your group project with your classmates. 
 
 ###### [On Photography](http://www.lab404.com/3741/readings/sontag.pdf) Resources
 * [artists etc. referenced](https://github.com/IDMNYU/webDev_C_Fall2022/blob/main/week05/code/sontag.html)
@@ -15,4 +15,5 @@
 * the Image-World
 
 ##### Thursday October 6
-* Sontag studio
+* Meet at Zwirner Gallery in Chelsea at 10am 
+* [Diane Arbus Exhibition](https://www.davidzwirner.com/exhibitions/2022/cataclysm-the-1972-diane-arbus-retrospective-revisited)
