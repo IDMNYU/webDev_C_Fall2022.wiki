@@ -39,3 +39,4 @@
 * Thaison - [Wireframe] https://gyazo.com/41d0cc426e8afd1a11d789953b77c9fd [Website] [Website](https://thaileaf.github.io/)
 * Othman - (https://imgur.com/a/y8xNkCB)
 * Kai-no wireframe - (https://kdouglass97.github.io/week4/index.html)
+* Amy - [site](https://amy-fouzia.github.io/ass03)
