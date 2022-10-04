@@ -18,4 +18,5 @@ With your partners, using flex + grid display (and don't forget the [references]
 
 ##### Thursday October 6
 * Meet at Zwirner Gallery in Chelsea at 10am 
+  * [525 west 19th street](https://www.google.com/maps/place/David+Zwirner/@40.745866,-74.006985,15z/data=!4m5!3m4!1s0x0:0x53c622628f724327!8m2!3d40.7458331!4d-74.0070091?hl=en)
 * [Diane Arbus Exhibition](https://www.davidzwirner.com/exhibitions/2022/cataclysm-the-1972-diane-arbus-retrospective-revisited)
