@@ -8,7 +8,7 @@
 
 ###### the essays:
 * In Plato's Cave - Angela, Cody, Kai
-* America, Seen Through Photographs, Darkly - stndt1, stndt 2
+* America, Seen Through Photographs, Darkly - stndt1, stndt 2, Anagha
 * Melancholy Objects - Sunny, Lucia, Hah-Young
 * The Heroism of Vision
 * Photographic Evangels - Hannah, Tom
