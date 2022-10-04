@@ -11,8 +11,8 @@
 * America, Seen Through Photographs, Darkly - Tanvi, Anees, Anagha
 * Melancholy Objects - Sunny, Lucia, Hah-Young
 * The Heroism of Vision - Ethan, Thaison, Othman
-* Photographic Evangels - Hannah, Tom
-* the Image-World - Natalie, Ash
+* Photographic Evangels - Hannah, Tom + Mirna
+* the Image-World - Natalie, Ash + Amy
 
 ##### Thursday October 6
 * Meet at Zwirner Gallery in Chelsea at 10am 
