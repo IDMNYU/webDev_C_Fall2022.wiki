@@ -7,7 +7,7 @@
 * [above code live](https://rebleo.github.io/nyu/2022/sontag/)
 
 ###### the essays:
-With your partners, using flex + grid display create a website response to your Sontag essay. Everyone should be able to speak to the ideas you are working with, Sontag's text and the code you used to build it. Sites due Thursday October 13. Post a link [here](https://github.com/IDMNYU/webDev_C_Fall2022/wiki/Week-07#on-photography-response-sites)
+With your partners, using flex + grid display (and don't forget the [references](https://rebleo.github.io/nyu/2022/sontag/) create a website response to your Sontag essay. Everyone should be able to speak to the ideas you are working with, Sontag's text and the code you used to build it. Sites due Thursday October 13. Post a link [here](https://github.com/IDMNYU/webDev_C_Fall2022/wiki/Week-07#on-photography-response-sites)
 
 * In Plato's Cave - Angela, Cody, Kai
 * America, Seen Through Photographs, Darkly - Tanvi, Anees, Anagha
