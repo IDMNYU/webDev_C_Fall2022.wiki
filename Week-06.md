@@ -12,7 +12,7 @@
 * Melancholy Objects - Sunny, Lucia, Hah-Young
 * The Heroism of Vision
 * Photographic Evangels - Hannah, Tom
-* the Image-World
+* the Image-World - Natalie, Ash
 
 ##### Thursday October 6
 * Meet at Zwirner Gallery in Chelsea at 10am 
