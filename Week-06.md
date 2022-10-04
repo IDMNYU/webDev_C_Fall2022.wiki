@@ -10,7 +10,7 @@
 * In Plato's Cave - Angela, Cody, Kai
 * America, Seen Through Photographs, Darkly - Tanvi, Anees, Anagha
 * Melancholy Objects - Sunny, Lucia, Hah-Young
-* The Heroism of Vision
+* The Heroism of Vision - Ethan, Thaison, Othman
 * Photographic Evangels - Hannah, Tom
 * the Image-World - Natalie, Ash
 
