@@ -19,7 +19,7 @@
 
 * 🐊 Tom 🐊 [https://thomasmccluskey.github.io/thomasmccluskey/](https://thomasmccluskey.github.io/thomasmccluskey/)
 
-* [🦖 Anagha 🦖] (https://anaghamenonnn.github.io/)
+* 🦖 Anagha 🦖 (https://anaghamenonnn.github.io/)
 
 * ❉ Lucia ❉ [mypage](https://luc1am.github.io/)
 
