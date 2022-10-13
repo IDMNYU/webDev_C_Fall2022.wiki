@@ -9,7 +9,7 @@
 ###### on Photography response sites:
 * In Plato's Cave - Angela, Cody, Kai
 * America, Seen Through Photographs, Darkly - Tanvi, Anees, Anagha
-* Melancholy Objects - Sunny, Lucia, Hah-Young
+* [Melancholy Objects](https://hahyoung-kim.github.io/homework4/onphotography.html) - Sunny, Lucia, Hah-Young
 * The Heroism of Vision - Ethan, Thaison, Othman
 * Photographic Evangels - Hannah, Tom + Mirna
 * the Image-World - Natalie, Ash + Amy
