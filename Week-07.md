@@ -7,7 +7,7 @@
 * Discuss Sontag essays and response sites. 
 
 ###### on Photography response sites:
-* In Plato's Cave - Angela, Cody, Kai
+* [In Plato's Cave](https://angelazhen.github.io/assignments/week5/inplatoscave.html) - Angela, Cody, Kai
 * America, Seen Through Photographs, Darkly - Tanvi, Anees, Anagha
 * [Melancholy Objects](https://hahyoung-kim.github.io/homework4/onphotography.html) - Sunny, Lucia, Hah-Young
 * The Heroism of Vision - Ethan, Thaison, Othman
