@@ -11,5 +11,5 @@
 * America, Seen Through Photographs, Darkly - Tanvi, Anees, Anagha
 * [Melancholy Objects](https://hahyoung-kim.github.io/homework4/onphotography.html) - Sunny, Lucia, Hah-Young
 * The Heroism of Vision - Ethan, Thaison, Othman
-* Photographic Evangels - Hannah, Tom + Mirna
+* [Photographic Evangels](https://hannah-y-zhao.github.io/Web-Dev-Blog/HW4-SontagResponse/index.html) - Hannah, Tom + Mirna
 * [the Image-World](https://amy-fouzia.github.io/midterm/ass04_peer) - Natalie, Ash + Amy
