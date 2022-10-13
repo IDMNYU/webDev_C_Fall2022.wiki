@@ -13,7 +13,7 @@
 
 * 👾 Cody 🔮 - [site!](https://cody-jiang-zhihong.github.io/)
 
-* 🍰 Hah-Young 🍰 - [github page](https://hahyoung-kim.github.io/)
+* [🍰 Hah-Young 🍰] (https://hahyoung-kim.github.io/)
 
 * 🥐 Thaison 🥐 [https://thaileaf.github.io/](https://thaileaf.github.io/)
 
