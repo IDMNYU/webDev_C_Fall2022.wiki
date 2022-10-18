@@ -11,7 +11,7 @@
 
 * 🗿 [Ashley](https://ashleyhou.github.io/) 🦐
 
-* [🍰 Hah-Young 🍰](https://hahyoung-kim.github.io/)
+* [🌷Hah-Young🪴](https://hahyoung-kim.github.io/)
 
 * 👾 Cody 🔮 - [site!](https://cody-jiang-zhihong.github.io/)
 
