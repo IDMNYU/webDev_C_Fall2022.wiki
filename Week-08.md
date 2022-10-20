@@ -9,5 +9,6 @@ ash: [rotate](https://www.w3schools.com/cssref/tryit.asp?filename=trycss_anim_tr
 * Othman: [keyframes](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes)
 
 * hahyoung: [animation play state](https://www.w3schools.com/cssref/css3_pr_animation-play-state.asp)
+*Lucia - [animation-name](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
 
 ##### Thursday October 20
