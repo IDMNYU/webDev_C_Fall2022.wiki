@@ -14,4 +14,6 @@ ash: [rotate](https://www.w3schools.com/cssref/tryit.asp?filename=trycss_anim_tr
 
 * anagha: [animation direction](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
 
+* Tanvi [transition-property](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-property)
+
 ##### Thursday October 20
