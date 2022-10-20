@@ -17,4 +17,6 @@
 
 * kai: [transform](https://www.w3schools.com/cssref/css3_pr_transform.asp)
 
+* hannah - [retain style](https://www.w3schools.com/cssref/css3_pr_animation-fill-mode.asp)
+
 ##### Thursday October 20
