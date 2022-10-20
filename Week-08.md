@@ -7,6 +7,6 @@
 ash: [rotate](https://www.w3schools.com/cssref/tryit.asp?filename=trycss_anim_transform)
 
 [transition](https://developer.mozilla.org/en-US/docs/Web/CSS/transition)
-
+* Othman: [keyframes] (https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes)
 
 ##### Thursday October 20
