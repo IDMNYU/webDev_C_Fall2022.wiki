@@ -23,6 +23,6 @@
 
 * Amy [animation-direction](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
 
-* Sunny [animation fill mode] (https://www.w3schools.com/cssref/css3_pr_animation-fill-mode.asp)
+* Sunny [animation fill mode](https://www.w3schools.com/cssref/css3_pr_animation-fill-mode.asp)
 
 ##### Thursday October 20
