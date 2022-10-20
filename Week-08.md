@@ -13,4 +13,6 @@
 
 * anagha: [animation direction](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
 
+* Ethan - [Animation iteration count.](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count)
+
 ##### Thursday October 20
