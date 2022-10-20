@@ -25,6 +25,6 @@
 
 * Sunny [animation fill mode](https://www.w3schools.com/cssref/css3_pr_animation-fill-mode.asp)
 
-* Angela [animation-direction](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
+* Angela [animation-duration](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration)
 
 ##### Thursday October 20
