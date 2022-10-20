@@ -6,7 +6,8 @@
 ###### Class generated CSS Animation resources:
 ash: [rotate](https://www.w3schools.com/cssref/tryit.asp?filename=trycss_anim_transform)
 
-[transition](https://developer.mozilla.org/en-US/docs/Web/CSS/transition)
 * Othman: [keyframes](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes)
+
+* hahyoung: [animation play state](https://www.w3schools.com/cssref/css3_pr_animation-play-state.asp)
 
 ##### Thursday October 20
