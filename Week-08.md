@@ -12,4 +12,6 @@ ash: [rotate](https://www.w3schools.com/cssref/tryit.asp?filename=trycss_anim_tr
 
 * Lucia - [animation-name](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
 
+* anagha: [animation direction] (https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
+
 ##### Thursday October 20
