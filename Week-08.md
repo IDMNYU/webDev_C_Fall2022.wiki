@@ -21,4 +21,6 @@
 
 * Tanvi [transition-property](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-property)
 
+* Amy [animation-direction](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
+
 ##### Thursday October 20
