@@ -15,4 +15,6 @@
 
 * Ethan - [Animation iteration count.](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count)
 
+* kai: [transform](https://www.w3schools.com/cssref/css3_pr_transform.asp)
+
 ##### Thursday October 20
