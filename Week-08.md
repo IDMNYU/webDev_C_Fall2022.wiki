@@ -27,4 +27,6 @@
 
 * Angela [animation-duration](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration)
 
+* Thaison [animation delay](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay)
+
 ##### Thursday October 20
