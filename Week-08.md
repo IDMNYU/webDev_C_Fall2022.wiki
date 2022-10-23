@@ -7,7 +7,7 @@
 * ash: [rotate](https://developer.mozilla.org/en-US/docs/Web/CSS/rotate)
 * Othman: [keyframes](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes)
 
-* hahyoung: [animation play state](https://www.w3schools.com/cssref/css3_pr_animation-play-state.asp)
+* hahyoung: [animation duration](https://www.w3schools.com/cssref/css3_pr_animation-duration.asp))
 
 * Lucia - [animation-name](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
 
