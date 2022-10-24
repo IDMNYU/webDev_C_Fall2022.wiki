@@ -31,4 +31,6 @@
 
 * Thaison [animation delay](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay)
 
+* Mirna [animation-timing-function](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function)
+
 ##### Thursday October 20
