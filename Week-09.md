@@ -2,7 +2,7 @@
 * discuss animation hw
 * intro to net.art pair programming presentation project
 
-#### netart projects pairs
+#### netart projects pairs:
 
 ##### Thursday October 27
-no formal class
+We will not meet formally on Thursday. Use the time to work on your project with your partner. You can use the classroom if you like or somewhere on the third floor.
