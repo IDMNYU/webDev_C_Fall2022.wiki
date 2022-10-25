@@ -29,7 +29,7 @@
 
 * Angela [animation-duration](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration)
 
-* Thaison [animation delay](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay)<\br>
+* Thaison [animation delay](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay)<br>
 [Website](https://thaileaf.github.io/)
 
 * Mirna [animation-timing-function](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function)
