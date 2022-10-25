@@ -7,7 +7,7 @@
 * lucia + sunny [love](https://anthology.rhizome.org/love)
 * Ethan, Othman + Thaison
 * Amy + Tanvi: [Screenfull](https://anthology.rhizome.org/screenfull)
-* Anagha, Anees + Mirna
+* Anagha, Anees + Mirna [386 DX](https://anthology.rhizome.org/386-dx)
 * Kai + Thomas
 * Cody + Hah-Young + Angela
 * Hannah + Natalie + Ash
