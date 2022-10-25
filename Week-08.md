@@ -4,7 +4,7 @@
   * Exercise + Assignment: research a CSS animation property and values. Add a link to it below. Create a web page with animation using the code you researched and yr original design / concept.
 
 ###### Class generated CSS Animation resources:
-* ash: [rotate](https://developer.mozilla.org/en-US/docs/Web/CSS/rotate)
+* ash: [rotate](https://developer.mozilla.org/en-US/docs/Web/CSS/rotate) [website](https://ashleyhou.github.io/animation/index.html)
 * Othman: [keyframes](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes)
 
 * hahyoung: [Animation duration](https://www.w3schools.com/cssref/css3_pr_animation-duration.asp), [Website](https://hahyoung-kim.github.io/)
