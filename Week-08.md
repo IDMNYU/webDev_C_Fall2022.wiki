@@ -11,7 +11,7 @@
 
 * Lucia - [animation-name](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-name)
 
-* anagha: [animation direction](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction), [website](https://anaghamenonnn.github.io/tetris.html)
+* anagha: [animation delay](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay), [website](https://anaghamenonnn.github.io/tetris.html)
 
 * Ethan - [Animation iteration count.](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count) / [Website](https://erw9695.github.io/Assignments/Week8Assignment/week8assignment.html)
 
