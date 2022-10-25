@@ -1,6 +1,6 @@
 ##### Tuesday October 25
 * discuss animation hw
-* intro to net.art pair programming presentatino project
+* intro to net.art pair programming presentation project
 
 #### netart projects pairs
 
