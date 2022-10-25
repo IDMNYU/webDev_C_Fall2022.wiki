@@ -19,7 +19,7 @@
 
 * hannah - [retain style](https://www.w3schools.com/cssref/css3_pr_animation-fill-mode.asp)
 
-* Tanvi [transition-property](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-property)
+* Tanvi [transition-property](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-property) [webste](https://tanvisaini.github.io/animation/animate.html)
 
 * Cody [animation-composition](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-composition)
 
