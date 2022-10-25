@@ -21,7 +21,7 @@
 
 * Tanvi [transition-property](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-property)
 
-* Cody [animation-play-state](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-play-state)
+* Cody [animation-composition](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-composition)
 
 * Amy [animation-direction](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
 
