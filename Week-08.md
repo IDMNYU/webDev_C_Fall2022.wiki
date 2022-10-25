@@ -15,7 +15,7 @@
 
 * Ethan - [Animation iteration count.](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count)
 
-* kai: [transform](https://www.w3schools.com/cssref/css3_pr_transform.asp) [halloween transform] (https://kdouglass97.github.io/week8/index.html)
+* kai: [transform](https://www.w3schools.com/cssref/css3_pr_transform.asp) [halloween transform](https://kdouglass97.github.io/week8/index.html)
 
 * hannah - [retain style](https://www.w3schools.com/cssref/css3_pr_animation-fill-mode.asp)
 
