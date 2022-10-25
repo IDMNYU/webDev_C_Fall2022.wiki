@@ -4,7 +4,7 @@
 
 #### netart projects pairs:
 
-* lucia + sunny
+* lucia + sunny [love](https://anthology.rhizome.org/love)
 * Ethan, Othman + Thaison
 * Amy + Tanvi: [Screenfull](https://anthology.rhizome.org/screenfull)
 * Anagha, Anees + Mirna
