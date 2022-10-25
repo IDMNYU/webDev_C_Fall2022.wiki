@@ -34,4 +34,6 @@
 
 * Mirna [animation-timing-function](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function)
 
+* Natalie [Keyframes](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes), [Pulse](https://codepen.io/saigowthamr/pen/PowdZqy), [Sticky Notes](https://code.tutsplus.com/tutorials/create-a-sticky-note-effect-in-5-easy-steps-with-css3-and-html5--net-13934), [Website!](https://nab9478.github.io/inclassanimations/inclassass.html)
+
 ##### Thursday October 20
