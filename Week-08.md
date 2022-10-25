@@ -25,7 +25,7 @@
 
 * Amy [animation-direction](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
 
-* Sunny [animation fill mode](https://www.w3schools.com/cssref/css3_pr_animation-fill-mode.asp)
+* Sunny [animation fill mode](https://www.w3schools.com/cssref/css3_pr_animation-fill-mode.asp) + [website](https://sunnysequeira.github.io/webdevanimation.html)
 
 * Angela [animation-duration](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration) + [web](https://angelazhen.github.io/)
 
