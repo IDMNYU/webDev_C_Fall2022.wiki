@@ -6,4 +6,5 @@
 * Tanvi's [website](https://tanvisaini.github.io/animation/animate.html)
 * Cody - [website](https://cody-jiang-zhihong.github.io/week8/week8.html)
 * anagha- [website](https://anaghamenonnn.github.io/tetris.html)
+* Kai [website](https://kdouglass97.github.io/week8/index.html)
 ##### Thursday October 27
