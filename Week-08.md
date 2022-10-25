@@ -21,7 +21,7 @@
 
 * Tanvi [transition-property](https://developer.mozilla.org/en-US/docs/Web/CSS/transition-property) [webste](https://tanvisaini.github.io/animation/animate.html)
 
-* Cody [animation-composition](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-composition) - [website](https://cody-jiang-zhihong.github.io/week8/week8.html)
+* Cody - [animation-composition](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-composition) - [website](https://cody-jiang-zhihong.github.io/week8/week8.html)
 
 * Amy [animation-direction](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
 
