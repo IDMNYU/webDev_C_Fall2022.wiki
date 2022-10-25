@@ -27,7 +27,7 @@
 
 * Sunny [animation fill mode](https://www.w3schools.com/cssref/css3_pr_animation-fill-mode.asp)
 
-* Angela [animation-duration](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration) + [https://angelazhen.github.io/](web)
+* Angela [animation-duration](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration) + [web](https://angelazhen.github.io/)
 
 * Thaison [animation delay](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay)<br>
 [Website](https://thaileaf.github.io/) \*Warning slight strobing lights\*
