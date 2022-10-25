@@ -1,5 +1,6 @@
 ##### Tuesday October 25
-* 
+* discuss animation hw
+* intro to net.art pair programming presentatino project
 
 #### CSS animations
 * Hah-Young [website](https://hahyoung-kim.github.io/)
