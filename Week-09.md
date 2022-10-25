@@ -9,7 +9,7 @@
 * Amy + Tanvi: [Screenfull](https://anthology.rhizome.org/screenfull)
 * Anagha, Anees + Mirna [386 DX](https://anthology.rhizome.org/386-dx)
 * Kai + Thomas [Starry Night](https://anthology.rhizome.org/starrynight)
-* Cody + Hah-Young + Angela
+* Cody + Hah-Young + Angela [Brandon](https://anthology.rhizome.org/brandon)
 * Hannah + Natalie + Ash - [9 Eyes](https://anthology.rhizome.org/9-eyes)
 
 ##### Thursday October 27
