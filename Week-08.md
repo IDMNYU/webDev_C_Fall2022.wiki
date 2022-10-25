@@ -13,7 +13,7 @@
 
 * anagha: [animation direction](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-direction)
 
-* Ethan - [Animation iteration count.](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count)
+* Ethan - [Animation iteration count.](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-iteration-count) / [Website](https://erw9695.github.io/Assignments/Week8Assignment/week8assignment.html)
 
 * kai: [transform](https://www.w3schools.com/cssref/css3_pr_transform.asp) ; [transform animation](https://kdouglass97.github.io/week8/index.html)
 
