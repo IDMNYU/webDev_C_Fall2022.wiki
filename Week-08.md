@@ -30,7 +30,7 @@
 * Angela [animation-duration](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-duration)
 
 * Thaison [animation delay](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-delay)<br>
-[Website](https://thaileaf.github.io/)
+[Website](https://thaileaf.github.io/) *Warning slight strobing lights*
 
 * Mirna [animation-timing-function](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function)
 
