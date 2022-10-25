@@ -6,3 +6,4 @@
 * rebecca + sally -the thing
 
 ##### Thursday October 27
+no formal class
