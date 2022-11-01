@@ -5,7 +5,7 @@
 #### netart projects pairs:
 
 * lucia + sunny [love](https://anthology.rhizome.org/love)
-* Ethan, Othman + Thaison [RMB City](https://anthology.rhizome.org/rmb-city)
+* Ethan, Othman + Thaison [RMB City](https://anthology.rhizome.org/rmb-city) | [Website](https://erw9695.github.io/Assignments/NetArtProject/index.html)
 * Amy + Tanvi: [Screenfull](https://anthology.rhizome.org/screenfull)
 * Anagha, Anees + Mirna [386 DX](https://anthology.rhizome.org/386-dx)
 * Kai + Thomas [Starry Night](https://anthology.rhizome.org/starrynight)
