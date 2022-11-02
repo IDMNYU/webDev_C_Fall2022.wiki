@@ -13,3 +13,5 @@
 * Intro to JavaScript
 
 ###### Assignment for Tuesday
+
+(https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
