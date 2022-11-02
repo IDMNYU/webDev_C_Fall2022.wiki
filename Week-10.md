@@ -10,3 +10,6 @@
 
 ##### Thursday November 3
 * net.art pair programming presentations
+* Intro to JavaScript
+
+###### Assignment for Tuesday
