@@ -15,6 +15,11 @@
 * Intro to JavaScript
 
 ###### Assignment for Tuesday
-Using the p5.js library create an interactive animation in the browser.
+Using the p5.js library create an interactive animation in the browser. Post a link below.
   * coding train for those new to programming - (https://www.youtube.com/watch?v=yPWkPOfnGsw)
+
+
+##### student p5 sketches:
+
+Future Reading:
 (https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
