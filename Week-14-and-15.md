@@ -8,4 +8,3 @@
 * In class user testing
 
 ##### Final Projects due by: TBD
-* no class wednesday dec 14
