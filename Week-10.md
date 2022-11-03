@@ -7,6 +7,7 @@
 * Cody + Hah-Young + Angela: [Wireframe](https://www.figma.com/file/pbK1nzi0lZbB1Kga1CrfqM/Net.Art?node-id=0%3A1), [Website](https://cody-jiang-zhihong.github.io/week10/index.html#s1)
 * Ethan, Othman, Thaison: [Website](https://erw9695.github.io/Assignments/NetArtProject/index.html)
 * Hannah, Natalie, Ash: [site](https://hannah-y-zhao.github.io/Web-Dev-Blog/HW6-NetArt/index.html)
+* [Anees, Mirna, Anagha](https://mirna-ashour.github.io/net_art/index.html)
 
 
 ##### Thursday November 3
