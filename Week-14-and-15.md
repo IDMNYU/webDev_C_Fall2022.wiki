@@ -3,8 +3,9 @@
 ##### Tuesday December 6
 
 ##### Thursday December 8
+* In class user testing
 
 ##### Tuesday December 13
-* In class user testing
+
 
 ##### Final Projects due by: TBD
