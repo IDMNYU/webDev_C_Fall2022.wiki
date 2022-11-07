@@ -2,7 +2,7 @@
 * Final Project Studio Day - no class
 
 ##### Thursday December 8
-* In class user testing
+* Mandatory in class user testing
 
 ##### Tuesday December 13
 * final project presentations
