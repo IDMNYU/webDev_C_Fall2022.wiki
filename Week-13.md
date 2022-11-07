@@ -5,7 +5,8 @@
 Thxgiving
 
 ##### Tuesday November 29
-* 
+* Intro to JQuery
+* Getting user data
 
 ##### Thursday December 1
 * 
