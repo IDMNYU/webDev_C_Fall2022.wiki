@@ -9,4 +9,4 @@ Thxgiving
 * Getting user data
 
 ##### Thursday December 1
-* 
+* Final Project Proposal Presentation
