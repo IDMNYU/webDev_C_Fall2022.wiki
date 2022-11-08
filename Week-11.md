@@ -1,4 +1,5 @@
 ##### Tuesday November 8
+* look at p5.js
 * Intro to [THE DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction)
 * Exercise - the button
 
