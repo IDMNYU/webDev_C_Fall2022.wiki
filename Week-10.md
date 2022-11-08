@@ -23,6 +23,6 @@ Using the p5.js library create an interactive animation in the browser. Post a l
 
 
 ##### student p5 sketches:
-Hah-Young[Website](hahyoung-kim.github.io)
+* Hah-Young [Website](hahyoung-kim.github.io)
 Future Reading:
 (https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
