@@ -31,6 +31,7 @@ Using the p5.js library create an interactive animation in the browser. Post a l
 * lucia [words are brush](https://luc1am.github.io/p5.html)
 * Ash [video capture](https://editor.p5js.org/ashleyhou/full/6R6G7oEtB)
 * Natalie - [test sketch](https://editor.p5js.org/natbruns/sketches/PRFnHC_qq)
+* Ethan - [Website](https://erw9695.github.io/Assignments/p5%20Assignment/p5Assignment.html)
 
 Future Reading:
 (https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
