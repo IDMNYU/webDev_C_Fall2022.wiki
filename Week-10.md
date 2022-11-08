@@ -16,7 +16,6 @@
 
 ###### Assignment for Tuesday
 Using the p5.js library create an interactive animation in the browser. Post a link below.
-* [Hannah (slight flashing lights)](https://hannah-y-zhao.github.io/Web-Dev-Blog/HW7-p5/index.html)
 
 
   * coding train for those new to programming - (https://www.youtube.com/watch?v=yPWkPOfnGsw)
@@ -24,6 +23,8 @@ Using the p5.js library create an interactive animation in the browser. Post a l
 
 ##### student p5 sketches:
 * Hah-Young [Website](https://hahyoung-kim.github.io/)
+* [Hannah (slight flashing lights)](https://hannah-y-zhao.github.io/Web-Dev-Blog/HW7-p5/index.html)
+
 
 
 Future Reading:
