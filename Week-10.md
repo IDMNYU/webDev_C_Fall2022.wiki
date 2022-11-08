@@ -27,7 +27,7 @@ Using the p5.js library create an interactive animation in the browser. Post a l
 * Kai [sketch](https://editor.p5js.org/ktd283/sketches/9iWIpJUa7) (issues getting interactions to work. attempted mouseOver, mousePressed, and buttons)
 * Amy [coloring page](https://amy-fouzia.github.io/p5sketch)
 * Cody [snake in the sea](https://cody-jiang-zhihong.github.io/week11/index.html)
-
+* Sunny [moving shape](https://editor.p5js.org/sunny24/full/NmrE4YRNp) (website is under construction)
 
 Future Reading:
 (https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
