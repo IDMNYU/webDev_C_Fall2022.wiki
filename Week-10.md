@@ -36,7 +36,7 @@ Using the p5.js library create an interactive animation in the browser. Post a l
 * Angela- [Website](https://angelazhen.github.io/assignments/week8/p5js.html)
 * Thaison - [Website](https://thaileaf.github.io/)
 * Tanvi - [website](https://editor.p5js.org/tanvisp0v/full/27TW4jME5)
-* Othman - [web editor]("https://editor.p5js.org/OthmanSuedey/full/aOZa7z4Ar")
+* Othman - [web editor](https://editor.p5js.org/OthmanSuedey/full/aOZa7z4Ar)
 
 Future Reading:
 (https://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
