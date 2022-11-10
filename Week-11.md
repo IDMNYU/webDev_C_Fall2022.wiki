@@ -13,3 +13,4 @@ We will not meet formally but use the time to work with your partner on your but
 
 ##### Assignment for Tuesday
 Buttons!
+* sunny and lucia [leave me alone](https://luc1am.github.io/the-button/index.html)
