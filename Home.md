@@ -25,7 +25,7 @@
 
 * [🌼Tanvi🌼](https://tanvisaini.github.io)
 
-* [💃🏽 Sunny 🕺🏽](https://sunnysequeira.github.io/)
+* [💃🏽 Sunny 🕺🏽](https://sunnysequeira.github.io/homepage/index.html)
 
 * [🤯 Othman 🥒](https://imgur.com/a/y8xNkCB)
 
