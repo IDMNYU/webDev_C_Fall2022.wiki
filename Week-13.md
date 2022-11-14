@@ -1,5 +1,6 @@
 ##### Tuesday November 22
 * Medium is the Massage Response site discussion
+* [Getting user media](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia)
 
 ##### Thursday November 24
 Thxgiving
