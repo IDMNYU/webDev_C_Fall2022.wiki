@@ -1,11 +1,12 @@
 ##### Tuesday November 15
 * Review button assignment
 * More Native ES6
-
+* intro to the medium is the message
 
 ##### Thursday November 17
-* intro to medium is the message
+* Medium is the Message studio time! We will not meet formally. 
 
 ##### Assignment:
-Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work [here]() by the start of class. 
+Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work below by the start of class. 
 
+##### Medium is the message responses:
