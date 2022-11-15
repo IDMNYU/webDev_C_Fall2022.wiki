@@ -18,7 +18,7 @@ Buttons!
 * hahyoung and kai [Color Generator](https://hahyoung-kim.github.io/homework8/index.html)
 * Amy and Tanvi [Stomp a Lanternfly](https://button-assignment.tanvisaini2.repl.co/)
 * Tom [Random Dog Image](https://thomasmccluskey.github.io/dogapi/)
-* Cody & Angela [Just Tiny buttons](https://cody-jiang-zhihong.github.io/webDev_C_Fall2022/week12/index.html)
+* Cody & Angela [Just Tiny buttons](https://cody-jiang-zhihong.github.io/webDev_C_Fall2022/week12/index.html) +[another one](https://angelazhen.github.io/assignments/week9/button.html)
 * Thaison and Anees and Anagha [website](https://thaileaf.github.io/Week12/)
 [Code](https://github.com/Thaileaf/Thaileaf.github.io/tree/main/Week12)
 * Natalie, Mirna, and Ash - [Buttons](https://nab9478.github.io/week11/index.html)
