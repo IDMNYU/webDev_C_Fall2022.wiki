@@ -15,9 +15,9 @@ We will not meet formally but use the time to work with your partner on your but
 Buttons!
 * sunny and lucia [leave me alone](https://luc1am.github.io/the-button/index.html)
 * [hannah and ethan](https://hannah-y-zhao.github.io/Web-Dev-Blog/HW8-Button/index.html)
-* Thaison and Anees and Anagha [website](https://thaileaf.github.io/Week12/)
-[Code](https://github.com/Thaileaf/Thaileaf.github.io/tree/main/Week12)
 * hahyoung and kai [Color Generator](https://hahyoung-kim.github.io/homework8/index.html)
 * Amy and Tanvi [Stomp a Lanternfly](https://button-assignment.tanvisaini2.repl.co/)
 * Tom [Random Dog Image](https://thomasmccluskey.github.io/dogapi/)
 * Cody & Angela [Just Tiny buttons](https://cody-jiang-zhihong.github.io/webDev_C_Fall2022/week12/index.html)
+* Thaison and Anees and Anagha [website](https://thaileaf.github.io/Week12/)
+[Code](https://github.com/Thaileaf/Thaileaf.github.io/tree/main/Week12)
