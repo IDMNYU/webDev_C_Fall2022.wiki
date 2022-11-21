@@ -27,7 +27,7 @@
 
 * [💃🏽 Sunny 🕺🏽](https://sunnysequeira.github.io/homepage/index.html)
 
-* [🤯 Othman 🥒](https://imgur.com/a/y8xNkCB)
+* [🤯 Othman 🥒](https://othmantali.hosting.nyu.edu/)
 
 * 🎈 Ethan 🎈- [https://erw9695.github.io/](https://erw9695.github.io/)
 
