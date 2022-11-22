@@ -16,3 +16,4 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 * [Anagha](https://anaghamenonnn.github.io/mediumismassage.html)
 * Angela's [Website](https://angelazhen.github.io/assignments/week10/mediumisthemessage.html)
 * [Mirna](https://mirna-ashour.github.io/week12/index.html)
+* [Natalie](https://nab9478.github.io/week12/medium.html)
