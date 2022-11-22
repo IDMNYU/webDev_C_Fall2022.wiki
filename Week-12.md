@@ -19,3 +19,4 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 * [Natalie](https://nab9478.github.io/week12/medium.html)
 * [Othman](https://othmantali.hosting.nyu.edu/)
 * [Hah-Young & Kai](https://hahyoung-kim.github.io/homework9/index.html)
+* [Ethan](https://erw9695.github.io/Assignments/MediumIsTheMessageAssignment/index.html)
