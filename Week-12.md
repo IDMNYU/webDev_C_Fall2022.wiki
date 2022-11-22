@@ -11,5 +11,5 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 
 ##### Medium is the message responses:
 
-Thaison [Website](https://thaileaf.github.io/Week13/)
-[Hannah](https://hannah-y-zhao.github.io/Web-Dev-Blog/HW9-McLuhanResponse/index.html)
+* Thaison [Website](https://thaileaf.github.io/Week13/)
+* [Hannah](https://hannah-y-zhao.github.io/Web-Dev-Blog/HW9-McLuhanResponse/index.html)
