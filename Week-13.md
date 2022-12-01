@@ -15,3 +15,4 @@ Thxgiving
 * Cody - [FinalProjProposal](https://docs.google.com/presentation/d/1-dyYBKCeweA05hDK2_99hHqONHWOFD2exMk_R88l5_E/edit#slide=id.g1a099e6b6cd_0_1)
 * Hah-Young - [Slides](https://docs.google.com/presentation/d/1lWaXTRFPMkhDPEi9c0WtVXGFEJC8HY5Ultne6J07LVo/edit?usp=sharing)
 * Hannah - [slides](https://docs.google.com/presentation/d/11PvUcFpb8DIOzKTXAbzw2PbGK-bnGy7pxD3tU55Pl2Y/edit?usp=sharing)
+* Tanvi - [slide deck](https://tanvisaini.github.io/finalIdea/finalIdea.html)
