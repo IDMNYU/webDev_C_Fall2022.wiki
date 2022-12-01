@@ -1,5 +1,5 @@
 ##### Tuesday December 6
-* Final Project Studio Day - no class
+* Final Project Presentations
 
 
 ###### Final Project Deliverables: 
