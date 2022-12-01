@@ -21,5 +21,6 @@ Using ** only ** native Javascript - create a web site in response to [The Mediu
 * [Hah-Young & Kai](https://hahyoung-kim.github.io/)
 * [Ethan](https://erw9695.github.io/Assignments/MediumIsTheMessageAssignment/index.html)
 * Cody - [TheMediumIsTheMassage](https://cody-jiang-zhihong.github.io/webDev_C_Fall2022/TheMediumIsTheMassage/index.html)
+* Amy & Tanvi [Medium is the Massage](https://tanvisaini.github.io/mediumIsTheMassage/mediumIsTheMassage.html)
 * [Ash](https://ashleyhou.github.io/medium/index.html)
 * [Sunny and Lucia](https://sunnysequeira.github.io/assignment12/massage.html)
