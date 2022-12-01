@@ -11,3 +11,4 @@ Thxgiving
 
 ##### Thursday December 1
 * Final Project Proposal Presentation
+* Ethan - [Slides](https://docs.google.com/presentation/d/1bXbIUV-Cn2bZnmxIXg8gkSZGFoHFYjhiFTMTPQ-qliE/edit?usp=sharing)
