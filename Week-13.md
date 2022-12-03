@@ -16,3 +16,4 @@ Thxgiving
 * Hah-Young - [Slides](https://docs.google.com/presentation/d/1lWaXTRFPMkhDPEi9c0WtVXGFEJC8HY5Ultne6J07LVo/edit?usp=sharing)
 * Hannah - [slides](https://docs.google.com/presentation/d/11PvUcFpb8DIOzKTXAbzw2PbGK-bnGy7pxD3tU55Pl2Y/edit?usp=sharing)
 * Tanvi - [slide deck](https://tanvisaini.github.io/finalIdea/finalIdea.html)
+* Thaison - [slides](https://docs.google.com/presentation/d/1OF22DZyxyDRRGiSL7aFGPqZhai4MpzcVEpA-hBJdNBM/edit?usp=sharing)
