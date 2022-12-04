@@ -17,4 +17,4 @@ Thxgiving
 * Hannah - [slides](https://docs.google.com/presentation/d/11PvUcFpb8DIOzKTXAbzw2PbGK-bnGy7pxD3tU55Pl2Y/edit?usp=sharing)
 * Tanvi - [slide deck](https://tanvisaini.github.io/finalIdea/finalIdea.html) + [website](https://tanvisaini.github.io/Eavesdrop/EavesdropIndex.html)
 * Thaison - [slides](https://docs.google.com/presentation/d/1OF22DZyxyDRRGiSL7aFGPqZhai4MpzcVEpA-hBJdNBM/edit?usp=sharing)
-* Kai - [slides] (https://docs.google.com/presentation/d/1uTlWspqoydTfAc6eR3oLkcXfyaUE6FIpnPplyAJEecM/edit?usp=sharing)
+* Kai - [slides](https://docs.google.com/presentation/d/1uTlWspqoydTfAc6eR3oLkcXfyaUE6FIpnPplyAJEecM/edit?usp=sharing)
