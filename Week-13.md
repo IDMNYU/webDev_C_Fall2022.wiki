@@ -18,3 +18,4 @@ Thxgiving
 * Tanvi - [slide deck](https://tanvisaini.github.io/finalIdea/finalIdea.html) + [website](https://tanvisaini.github.io/Eavesdrop/EavesdropIndex.html)
 * Thaison - [slides](https://docs.google.com/presentation/d/1OF22DZyxyDRRGiSL7aFGPqZhai4MpzcVEpA-hBJdNBM/edit?usp=sharing)
 * Kai - [slides](https://docs.google.com/presentation/d/1uTlWspqoydTfAc6eR3oLkcXfyaUE6FIpnPplyAJEecM/edit?usp=sharing)
+* Sunny - [slides](https://docs.google.com/presentation/d/1yo2RbFie7LixMYuKSDTnB8kDrP9K3LPNDud5OeUr1Ys/edit#slide=id.p) * didn't realize we had to post these! i shared it with you so you can see it was done on time
