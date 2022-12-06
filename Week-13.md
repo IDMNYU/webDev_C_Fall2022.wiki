@@ -23,3 +23,4 @@ Thxgiving
 * Othman - [Presentation](https://docs.google.com/presentation/d/1ewY6ykxqY1x-6_myGkTSbdxMNZHAaY7ybBcFHdOqLMM/edit?usp=sharing)
 * Mirna - [slides](https://docs.google.com/presentation/d/1sKVQ16j4tfvI7qecolrNvtt_ZlF5KIC9ZslDqqgRy7I/edit#slide=id.g1aa4051c083_0_0)
 * [Amy](https://amy-fouzia.github.io/finalPresentation.html)
+* lucia - [final proposal](https://drive.google.com/file/d/1tWNcKuf0tMi6O1oIhcXU33IibR1u3-hl/view?usp=sharing)
