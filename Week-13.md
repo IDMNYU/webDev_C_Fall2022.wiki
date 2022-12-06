@@ -25,3 +25,4 @@ Thxgiving
 * [Amy](https://amy-fouzia.github.io/finalPresentation.html)
 * lucia - [final proposal](https://drive.google.com/file/d/1tWNcKuf0tMi6O1oIhcXU33IibR1u3-hl/view?usp=sharing)
 * Natalie - [Final Proposal](https://docs.google.com/presentation/d/1HDdFGCJtAvV0l3yhyVzOHdr35tY9O1dTeBPIAQncoqk/edit?usp=sharing)
+* Ash - [slides](https://www.canva.com/design/DAFTh53Zmwc/Pb_KAwt8-tMJCg0nhziECw/view?utm_content=DAFTh53Zmwc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
