@@ -20,4 +20,4 @@
 * final project presentations
 
 
-##### Final Project sites due by: TBD
+##### Final Projects + Documentation sites due Friday Dec. 16th by 11:59pm
