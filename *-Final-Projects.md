@@ -1,4 +1,4 @@
 ##### Final Projects + Documentation
 
 * Hannah Zhao - [Slides](https://docs.google.com/presentation/d/1pmc4BvFrIcY7KxXs4gJPJ-FL4xluK3m59cgVxvZEWS8/edit?usp=sharing)
-*Tanvi [Slide Deck](https://docs.google.com/presentation/d/1Vi73ckRlWT4w9X5w0V1EfQ5Ti2uD6DZ-OxpMw3Hlczs/edit?usp=sharing)
+* Tanvi [Slide Deck](https://docs.google.com/presentation/d/1Vi73ckRlWT4w9X5w0V1EfQ5Ti2uD6DZ-OxpMw3Hlczs/edit?usp=sharing)
