@@ -1,4 +1,7 @@
 ##### Class participants:
+
+* 🐠 Angela 🐠 [Github Page](https://angelazhen.github.io/)
+
 * [🦉 Mirna 🍜](https://mirna-ashour.github.io)
  
 * 🤠 Natalie 🥳 - [GitHub page](https://nab9478.github.io/)
@@ -32,8 +35,6 @@
 * 🎈 Ethan 🎈- [https://erw9695.github.io/](https://erw9695.github.io/)
 
 * 🐐 Hannah 🐐 [HW Blog](https://hannah-y-zhao.github.io/Web-Dev-Blog/)
-
-* 🐠 Angela 🐠 [Github Page](https://angelazhen.github.io/)
 
 
 
