@@ -23,5 +23,6 @@
 * Cody - [Final Project](https://cody-jiang-zhihong.github.io/webDev_C_Fall2022/PKM/index.html) + [Documentation](https://docs.google.com/presentation/d/1-dyYBKCeweA05hDK2_99hHqONHWOFD2exMk_R88l5_E/edit?usp=sharing)
 * Tanvi - [final presentation](https://docs.google.com/presentation/d/1CytlB6N8RHVvLrKcAHwmaPDcn4r7ty62JLoh2f3uyjs/edit?usp=sharing)
 * Sunny - [final presentation](https://docs.google.com/presentation/d/1aqyLMcQKKzflChHqqiaj-jVzO8s1ORd06h1p5WtHZRw/edit#slide=id.p)
+* Mirna- [slides](https://docs.google.com/presentation/d/1sKVQ16j4tfvI7qecolrNvtt_ZlF5KIC9ZslDqqgRy7I/edit#slide=id.g1aacf77db0a_0_126)
 
 ##### [Final Projects + Documentation sites due Friday Dec. 16th by 11:59pm](https://github.com/IDMNYU/webDev_C_Fall2022/wiki/*-Final-Projects) <--- post links here
