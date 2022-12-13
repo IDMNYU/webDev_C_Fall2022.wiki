@@ -9,3 +9,4 @@
 * Ethan - [Website](https://erw9695.github.io/Assignments/FinalProject/index.html) + [Documentation](https://docs.google.com/presentation/d/1OxBVvecNzu5EDQJOwypmI6pPmbXhx1Ar5pT0amEnlaI/edit?usp=sharing)
 * Ash - [slides](https://www.canva.com/design/DAFUnhTjSeU/NAcxrMk3hB7oaZXxwqBKOw/view?utm_content=DAFUnhTjSeU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) [project](https://ashleyhou.github.io/final/index.html)
 * Angela - [Website](https://angelazhen.github.io/)
+* lucia [lucia](https://docs.google.com/presentation/d/1Bg9QZbt24lI9QN1GlVOUVV2_8p6bbZMa/edit?usp=sharing&ouid=110755452874655921474&rtpof=true&sd=true)
