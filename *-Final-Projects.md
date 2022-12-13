@@ -5,4 +5,4 @@
 * Hah-Young [Final Presentation](https://docs.google.com/presentation/d/1ngLYwl6VrkCsrIYYP3yfrKyBsRgnHT8pFWw-FLjV0sE/edit?usp=sharing)
 * Thaison [Final](https://thaileaf.github.io/FinalProj/index.html) [Documentation](https://thaileaf.github.io/FinalProj/documentation.html)
 * Cody - [Final Project](https://cody-jiang-zhihong.github.io/webDev_C_Fall2022/PKM/index.html) + [Documentation](https://docs.google.com/presentation/d/1-dyYBKCeweA05hDK2_99hHqONHWOFD2exMk_R88l5_E/edit?usp=sharing)
-* Kai = [Deck](https://docs.google.com/presentation/d/1uTlWspqoydTfAc6eR3oLkcXfyaUE6FIpnPplyAJEecM/edit?usp=sharing)
+* Kai - [project](https://kdouglass97.github.io/week15_FINAL/index.html)[Deck](https://docs.google.com/presentation/d/1uTlWspqoydTfAc6eR3oLkcXfyaUE6FIpnPplyAJEecM/edit?usp=sharing)
