@@ -6,3 +6,4 @@
 * Thaison [Final](https://thaileaf.github.io/FinalProj/index.html) [Documentation](https://thaileaf.github.io/FinalProj/documentation.html)
 * Cody - [Final Project](https://cody-jiang-zhihong.github.io/webDev_C_Fall2022/PKM/index.html) + [Documentation](https://docs.google.com/presentation/d/1-dyYBKCeweA05hDK2_99hHqONHWOFD2exMk_R88l5_E/edit?usp=sharing)
 * Kai - [project](https://kdouglass97.github.io/week15_FINAL/index.html)[Deck](https://docs.google.com/presentation/d/1uTlWspqoydTfAc6eR3oLkcXfyaUE6FIpnPplyAJEecM/edit?usp=sharing)
+* Ethan - [Website](https://erw9695.github.io/Assignments/FinalProject/index.html) + [Documentation](https://docs.google.com/presentation/d/1OxBVvecNzu5EDQJOwypmI6pPmbXhx1Ar5pT0amEnlaI/edit?usp=sharing)
