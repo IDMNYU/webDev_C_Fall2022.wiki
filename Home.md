@@ -10,7 +10,7 @@
 
 * [🍣 k a i 🍣](https://kdouglass97.github.io/)
 
-* [✿ Amy Fouzia ✿](https://amy-fouzia.github.io/)
+* [✿ Amy Fouzia ✿](https://amy-fouzia.github.io/webDev)
 
 * 🗿 [Ashley](https://ashleyhou.github.io/) 🦐
 
