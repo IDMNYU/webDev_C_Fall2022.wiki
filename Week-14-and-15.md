@@ -14,7 +14,6 @@
 
 ##### Thursday December 8
 * Mandatory in class user testing (this is mandatory but also fun)
-* [amy](https://amy-fouzia.github.io/final_project/final.html) (hit right/left arrows)
 
 ##### Tuesday December 13
 * final project presentations
