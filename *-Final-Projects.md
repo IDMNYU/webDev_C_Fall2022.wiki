@@ -12,3 +12,4 @@
 * Ash - [slides](https://www.canva.com/design/DAFUnhTjSeU/NAcxrMk3hB7oaZXxwqBKOw/view?utm_content=DAFUnhTjSeU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) [project](https://ashleyhou.github.io/final/index.html)
 * Angela - [Website](https://angelazhen.github.io/) + [Presentation Deck](https://www.figma.com/proto/y8mqm8gkZodgINarBD0mtT/Webdev-Final-Proposal?page-id=13%3A276&node-id=19%3A11&viewport=506%2C260%2C0.08&scaling=contain)
 * lucia [lucia](https://docs.google.com/presentation/d/1Bg9QZbt24lI9QN1GlVOUVV2_8p6bbZMa/edit?usp=sharing&ouid=110755452874655921474&rtpof=true&sd=true)
+* Othman - [WebPage + Documentation](https://othmantali.hosting.nyu.edu/)
