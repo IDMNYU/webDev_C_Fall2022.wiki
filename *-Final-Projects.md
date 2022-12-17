@@ -15,3 +15,4 @@
 * Othman - [WebPage + Documentation](https://othmantali.hosting.nyu.edu/)
 * Sunny - [Website](https://sunnysequeira.github.io/finalproject/homepage.html) + [Documentation Slide Deck](https://docs.google.com/presentation/d/1nUUbzoNMYuni6GWcY0eluW0lNlxMbc5qDEWDu26IHZU/edit?usp=sharing)
 * Natalie - [Final](https://nab9478.github.io/final/homepage.html) + [Documentation](https://docs.google.com/document/d/1oXoaVRVUou1Cy0vmBMJ0x1PwSwHlVX6xuvO9N_7nRds/edit?usp=sharing) + [Class Website](https://nab9478.github.io/). There are some pages which require a password --> Password: VIOLETS2223
+* Mirna - [website](https://mirna-ashour.github.io/final/index.html), [slides](https://docs.google.com/presentation/d/1sKVQ16j4tfvI7qecolrNvtt_ZlF5KIC9ZslDqqgRy7I/edit#slide=id.p)
