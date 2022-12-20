@@ -2,6 +2,7 @@
 
 * Hannah Zhao - [Slides](https://docs.google.com/presentation/d/1pmc4BvFrIcY7KxXs4gJPJ-FL4xluK3m59cgVxvZEWS8/edit?usp=sharing)
 * Thomas McCluskey - [Slides](https://docs.google.com/presentation/d/1OhplaHP-FrYDUb1L2jpjMYfwRyqaVT_vaohJSEURl4o/edit?usp=sharing) + [Website](https://thomasmccluskey.org)
+* Anees:[project](https://aneeschopra.github.io/introgame.html)
 * Tanvi's [Slide Deck](https://docs.google.com/presentation/d/1Vi73ckRlWT4w9X5w0V1EfQ5Ti2uD6DZ-OxpMw3Hlczs/edit?usp=sharing)
 * Amy: [Project](https://amy-fouzia.github.io/final_project/final.html) / [Slides](https://amy-fouzia.github.io/finalPresentation.html)
 * Hah-Young [Final](https://hahyoung-kim.github.io/homework11/index.html) + [Documentation Slide Deck](https://docs.google.com/presentation/d/1IEf2t8wthrKz2_iHTa9uANMdngrr_JCBxUxNIXYR300/edit?usp=sharing)
