@@ -27,3 +27,4 @@ Thxgiving
 * Natalie - [Final Proposal](https://docs.google.com/presentation/d/1HDdFGCJtAvV0l3yhyVzOHdr35tY9O1dTeBPIAQncoqk/edit?usp=sharing)
 * Ash - [slides](https://www.canva.com/design/DAFTh53Zmwc/Pb_KAwt8-tMJCg0nhziECw/view?utm_content=DAFTh53Zmwc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 * Angela - [Proposal Presentation](https://www.figma.com/file/y8mqm8gkZodgINarBD0mtT/Untitled?node-id=0%3A1&t=QHZMVjpBImq0BvkQ-1)
+* Tom - [Proposal Presentation](https://docs.google.com/presentation/d/1OhplaHP-FrYDUb1L2jpjMYfwRyqaVT_vaohJSEURl4o/edit?usp=sharing)
